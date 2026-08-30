@@ -1,2 +1,5 @@
 bank_transactions.csv
 bankcleaned_for_powerbi.csv
+bank_cleaned_for_powerbi.csv
+.ipynb_checkpoints/*
+.DS_Store
